@@ -43,7 +43,7 @@ export class AuthService {
     }
 
     const token = this.jwtService.sign({
-      sub: profile.userId,
+      sub: profile.id,
       email: profile.email,
     });
 
